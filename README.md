@@ -19,6 +19,7 @@ I build systems for organizations that need to make good decisions under real co
 | [Retail Customer Micro-Segmentation](./bby-microsegmentation-analysis) | Identified four high-value customer micro-segments from loyalty and demographic data to inform targeted marketing strategy. |
 | [Global Market Entry Analysis](./market-entry-analysis-sports-brand) | Evaluated eight candidate international markets for a sports clothing brand's expansion using economic, demographic, and competitive data. |
 | [Advertising Budget Allocation Strategy](./superstore-budget-allocation) | Analyzed two years of sales and margin data to build a weighted budget allocation model across product categories and regions. |
+| [Superstore Sales & Marketing Dashboard](./superstore-tableau-dashboard) | Built a multi-dashboard Tableau workbook covering executive KPIs, customer cohort analysis, and product/category performance. |
 
 More projects, including product case studies from my professional work and the BMG diagnostic framework, are on their way.
 
