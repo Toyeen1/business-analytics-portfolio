@@ -23,6 +23,8 @@ I build systems for organizations that need to make good decisions under real co
 
 More projects, including product case studies from my professional work and the BMG diagnostic framework, are on their way.
 
+Looking for professional case studies (product management, operations)? Check out [product-case-studies](https://github.com/Toyeen1/product-case-studies).
+
 ## Let's connect
 
 📫 [LinkedIn](https://www.linkedin.com/in/toyin-emmanuel/)
