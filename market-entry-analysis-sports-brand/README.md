@@ -19,4 +19,4 @@ A market-entry strategy analysis for a European sports clothing brand evaluating
 
 ## Notes
 
-This was completed as part of graduate coursework in business analytics.
+This was completed as part of business analytics project.

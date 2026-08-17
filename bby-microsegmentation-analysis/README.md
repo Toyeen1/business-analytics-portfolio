@@ -25,4 +25,4 @@ A market segmentation project analyzing a retailer's loyalty program and househo
 
 ## Notes
 
-This was completed as part of graduate coursework in business analytics.
+This was completed as part of business analytics project.
