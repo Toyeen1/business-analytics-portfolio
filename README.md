@@ -1,13 +1,13 @@
 # Hi, I'm Toyin 👋
 
-Product manager and AI strategy consultant with a background in business analytics, based in Boston.
+Product manager and AI strategy consultant with a background in business analytics, based in Texas.
 
 I build systems for organizations that need to make good decisions under real constraints, whether that's a nonprofit trying to responsibly adopt AI, or a business trying to figure out where its next customer is coming from.
 
 ## What I do
 
 - 🦋 **Founder, Butterfly Mandate Group (BMG)** — an AI strategy and systems consulting practice for purpose-driven organizations, built around a diagnostic framework for assessing organizational AI readiness
-- 🎓 **Product & Operations Lead, Heaven's Gate Academy** — a nonprofit edtech platform, where I own product strategy, LMS operations, and student experience
+- 🎓 **Product Ops Manager, Heaven's Gate Academy** — a nonprofit edtech platform, where I own product strategy, LMS operations, and student experience
 - 📊 Background in business analytics: forecasting, classification, segmentation, and market analysis, using Python, R, and Tableau
 - 🌱 Building toward a PhD studying how resource-constrained organizations build the capacity to adopt AI effectively
 
